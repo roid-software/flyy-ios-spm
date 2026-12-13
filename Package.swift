@@ -5,11 +5,11 @@ import PackageDescription
 // Swift compiles this manifest with the app's own compiler, so each Xcode gets the newest
 // FlyyFramework build it can import (Swift can only import builds from the same or an older Xcode).
 #if compiler(>=6.4) // built with Xcode 27.2
-let zip = (url: "https://cdn.flyyx.in/flyy-assets/assets/ios-sdk/xcode27.2/1.3.157/FlyyFramework.zip",
-           checksum: "12d0d241d1643504ec2fd71407392ae1a20967fed8fec09f18d2ea70622cc904")
+let zip = (url: "https://cdn.flyyx.in/flyy-assets/assets/ios-sdk/xcode27.2/1.3.158/FlyyFramework.zip",
+           checksum: "bbd78ea38512191912f237a316bcf587222a8e8273b301385b14cada3660035c")
 #else // built with Xcode 26.2 (Swift 6.2): works with every supported Xcode
-let zip = (url: "https://cdn.flyyx.in/flyy-assets/assets/ios-sdk/xcode26.2/1.3.157/FlyyFramework.zip",
-           checksum: "5569a083ca075f5bdcb8d96f330397020d530265ca5d1d8cd20893f5192ae461")
+let zip = (url: "https://cdn.flyyx.in/flyy-assets/assets/ios-sdk/xcode26.2/1.3.158/FlyyFramework.zip",
+           checksum: "14b216f1b6973ecc90be0c2006a6578462398f27d2d7565edc39b6cdb2028cf8")
 #endif
 
 let package = Package(
